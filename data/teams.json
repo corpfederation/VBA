@@ -1,0 +1,114 @@
+﻿[
+    {
+        "id":  "mil",
+        "name":  "Milwaukee Bucks",
+        "division":  "East",
+        "color":  "#00471b",
+        "roster":  [
+
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "gsw",
+        "name":  "Golden State Warriors",
+        "division":  "East",
+        "color":  "#1d428a",
+        "roster":  [
+                       "559.Elij4h",
+                       "5pf3",
+                       "Amiri 2 wavy",
+                       "DRPXXYace]",
+                       "King",
+                       "Oustin",
+                       "mathiii",
+                       "south"
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "mia",
+        "name":  "Miami Heat",
+        "division":  "East",
+        "color":  "#98002e",
+        "roster":  [
+
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "okc",
+        "name":  "Oklahoma City Thunder",
+        "division":  "East",
+        "color":  "#007ac1",
+        "roster":  [
+                       "Temu Luka",
+                       "lorp"
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "bos",
+        "name":  "Boston Celtics",
+        "division":  "East",
+        "color":  "#007a33",
+        "roster":  [
+                       "Angel",
+                       "DH2",
+                       "Dr Christopher Greenwood Sr P.hD",
+                       "tango"
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "nyk",
+        "name":  "New York Knicks",
+        "division":  "West",
+        "color":  "#f58426",
+        "roster":  [
+                       "ESPADA{4}",
+                       "SXCRED_MXSK",
+                       "luv temuklay",
+                       "🧤 ROCKYMORE 🧤"
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "phi",
+        "name":  "Philadelphia 76ers",
+        "division":  "West",
+        "color":  "#006bb6",
+        "roster":  [
+                       "Aliexpress Harris Blitzer",
+                       "James",
+                       "King",
+                       "Kurovr",
+                       "SHADOW.unity",
+                       "👁️"
+                   ],
+        "wins":  null,
+        "losses":  null
+    },
+    {
+        "id":  "lal",
+        "name":  "Los Angeles Lakers",
+        "division":  "West",
+        "color":  "#552583",
+        "roster":  [
+                       "Dior",
+                       "Prince",
+                       "Slurpee",
+                       "Temu Luka"
+                   ],
+        "wins":  null,
+        "losses":  null
+    }
+]
+
+

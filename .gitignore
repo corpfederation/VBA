@@ -1,0 +1,7 @@
+backups/
+admin/
+updates/
+*.ps1
+*.bak
+.env
+.env.*
