@@ -1,12 +1,4 @@
-﻿window.VBA_SCHEDULE = [
-    {
-        "id":  "20261228-LAL-PHI",
-        "date":  "2026-12-28",
-        "time":  "3:00 PM EST",
-        "a":  "LAL",
-        "b":  "PHI",
-        "streamed":  true
-    },
+window.VBA_SCHEDULE = [
     {
         "id":  "20261228-BOS-NYK",
         "date":  "2026-12-28",
