@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "id":  "mil",
         "name":  "Milwaukee Bucks",
@@ -46,7 +46,8 @@
         "color":  "#007ac1",
         "roster":  [
                        "Temu Luka",
-                       "lorp"
+                       "lorp",
+                       "bron"
                    ],
         "wins":  null,
         "losses":  null
@@ -110,5 +111,3 @@
         "losses":  null
     }
 ]
-
-
