@@ -17,11 +17,11 @@ window.VBA_STANDINGS = [
     {
         "team":  "OKC",
         "w":  1,
-        "l":  0
+        "l":  1
     },
     {
         "team":  "BOS",
-        "w":  2,
+        "w":  3,
         "l":  0
     },
     {
