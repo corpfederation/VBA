@@ -1,26 +1,11 @@
-﻿[
-  {
-    "id": "discord-001",
-    "winner": "PHI",
-    "loser": "BOS",
-    "winnerScore": 51,
-    "loserScore": 24,
-    "status": "Mid-game forfeit"
-  },
-  {
-    "id": "discord-002",
-    "winner": "LAL",
-    "loser": "GSW",
-    "winnerScore": 136,
-    "loserScore": 78,
-    "status": "Final"
-  },
-  {
-    "id": "discord-003",
-    "winner": "NYK",
-    "loser": "OKC",
-    "winnerScore": null,
-    "loserScore": null,
-    "status": "Forfeit"
-  }
+[
+    {
+        "id":  "e11dbe2653e44fb2ab4026bca0e4b639",
+        "winner":  "OKC",
+        "loser":  "NYK",
+        "winnerScore":  null,
+        "loserScore":  null,
+        "status":  "Forfeit",
+        "date":  "2026-12-28"
+    }
 ]
