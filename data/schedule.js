@@ -1,18 +1,18 @@
 window.VBA_SCHEDULE = [
     {
-        "id":  "20261228-BOS-NYK",
+        "id":  "249b280858114bbe9e422c53edd2fc05",
         "date":  "2026-12-28",
-        "time":  "8:00 PM EST",
+        "time":  "8:00 PM ET",
         "a":  "BOS",
-        "b":  "NYK",
+        "b":  "LAL",
         "streamed":  true
     },
     {
-        "id":  "20261228-GSW-OKC",
+        "id":  "3ecff82fbc554bb68c72f772e5b2b016",
         "date":  "2026-12-28",
-        "time":  "10:00 PM EST",
-        "a":  "GSW",
+        "time":  "10:00 PM ET",
+        "a":  "NYK",
         "b":  "OKC",
-        "streamed":  false
+        "streamed":  true
     }
 ];
