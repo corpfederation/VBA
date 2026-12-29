@@ -1,0 +1,1 @@
+window.VBA_NEWS = [];
