@@ -7,7 +7,7 @@ window.VBA_STANDINGS = [
     {
         "team":  "GSW",
         "w":  1,
-        "l":  0
+        "l":  1
     },
     {
         "team":  "MIA",
@@ -31,7 +31,7 @@ window.VBA_STANDINGS = [
     },
     {
         "team":  "PHI",
-        "w":  1,
+        "w":  2,
         "l":  0
     },
     {
