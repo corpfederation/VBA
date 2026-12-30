@@ -16,5 +16,14 @@
         "loserScore":  28,
         "status":  "Final",
         "date":  "2026-12-29"
+    },
+    {
+        "id":  "f068dd62becf4be0a3293e9e5570e308",
+        "winner":  "LAL",
+        "loser":  "NYK",
+        "winnerScore":  50,
+        "loserScore":  40,
+        "status":  "Mid-game forfeit",
+        "date":  "2026-12-29"
     }
 ]
