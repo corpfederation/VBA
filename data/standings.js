@@ -27,7 +27,7 @@ window.VBA_STANDINGS = [
     {
         "team":  "NYK",
         "w":  1,
-        "l":  1
+        "l":  2
     },
     {
         "team":  "PHI",
@@ -36,7 +36,7 @@ window.VBA_STANDINGS = [
     },
     {
         "team":  "LAL",
-        "w":  1,
+        "w":  2,
         "l":  1
     }
 ];
