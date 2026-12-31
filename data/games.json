@@ -25,5 +25,14 @@
         "loserScore":  20,
         "status":  "Mid-game forfeit",
         "date":  "2026-12-30"
+    },
+    {
+        "id":  "2b85824241b3490fb83338b54a2d7ea2",
+        "winner":  "OKC",
+        "loser":  "LAL",
+        "winnerScore":  101,
+        "loserScore":  98,
+        "status":  "Final",
+        "date":  "2026-12-30"
     }
 ]
