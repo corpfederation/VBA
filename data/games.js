@@ -34,5 +34,14 @@ window.VBA_GAMES = [
         "loserScore":  98,
         "status":  "Final",
         "date":  "2026-12-30"
+    },
+    {
+        "id":  "49c7bd35ce03439e91f32beef9383260",
+        "winner":  "NYK",
+        "loser":  "BOS",
+        "winnerScore":  108,
+        "loserScore":  42,
+        "status":  "Final",
+        "date":  "2027-01-01"
     }
 ];
